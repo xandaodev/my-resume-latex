@@ -1,0 +1,162 @@
+%-------------------------
+% Resume in Latex
+% Author : Alexandre Vital Demolinari Pereira
+% Based off of: https://github.com/jakeryang/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[portuguese]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage[T1]{fontenc}
+
+% Adjust margins - Margem superior subida para -.8in e ajustes de altura
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{0in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.8in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Colors
+\definecolor{light-grey}{gray}{0.83}
+\definecolor{dark-grey}{gray}{0.3}
+\definecolor{text-grey}{gray}{.08}
+
+% Section formatting
+\titleformat{\section}{
+    \bfseries \vspace{2pt} \raggedright \large
+}{}{0em}{}[\color{light-grey} {\titlerule[1.5pt]} \vspace{-4pt}]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[2]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\color{dark-grey}\small #2} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      #1 & {\color{dark-grey}\small #2} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+\color{text-grey}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Large ALEXANDRE VITAL DEMOLINARI PEREIRA} \\ \vspace{2pt}
+    \small 
+    \faMapMarker* São João del-Rei, MG \hspace{2pt} $|$ \hspace{2pt} 20 Anos \hspace{2pt} $|$ \hspace{2pt} \faEnvelope \hspace{1pt} alexandrevitaldp@gmail.com \hspace{2pt} $|$ \hspace{2pt} \faPhone* \hspace{1pt} (32) 999105944 \\
+    \faLinkedin \hspace{1pt} \href{https://linkedin.com/in/alexandrevital}{linkedin.com/in/alexandrevital} \hspace{2pt} $|$ \hspace{2pt} \faGithub \hspace{1pt} \href{https://github.com/xandaodev}{github.com/xandaodev}
+\end{center}
+%-----------OBJETIVO-----------
+\section{OBJETIVO}
+\small{\textbf{Estágio} ou \textbf{vaga Júnior em TI}. Busco aplicar meu \textbf{raciocínio lógico e analítico} para o desenvolvimento de \textbf{sistemas robustos e eficientes}. Com foco em \textbf{resolução de problemas complexos} e otimização de processos, visando evoluir tecnicamente e contribuir para a entrega de soluções de alta qualidade em conjunto com a equipe.}
+%-----------RESUMO PROFISSIONAL-----------
+\section{RESUMO PROFISSIONAL}
+\small{Estudante de \textbf{Ciência da Computação} com raciocínio lógico sólido e experiência prática em \textbf{desenvolvimento Java} e \textbf{manipulação de bancos de dados SQL}. Atuei como \textbf{monitor de Estrutura de Dados}, auxiliando na resolução de problemas e competições de programação. Perfil multifuncional que alia o raciocínio lógico da computação à visão sistêmica e maturidade profissional adquirida na \textbf{gestão de negócios}, vendas e eventos.}
+
+%-----------EDUCATION-----------
+\section{FORMAÇÃO ACADÊMICA}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Bacharelado em Ciência da Computação - Universidade Federal de São João del Rei}{Out 2024 - Out 2028}
+      \vspace{2pt}
+      \small{4/9 períodos $|$ Período integral      -       (Período da manhã disponível)} \\[2pt] % ADICIONADO ESPAÇO MANUAL AQUI
+      \small{\textbf{Disciplinas Relevantes}: Algoritmos, Estrutura de Dados, Programação Modular, Lógica, Arquitetura e Organização de Computadores, Grafos, Sistemas Lógicos Digitais, Análise e Projeto de Software, Projeto e Análise de Algoritmos.}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{EXPERIÊNCIA PROFISSIONAL}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Monitoria de Estrutura de Dados | UFSJ}{Set 2025- Dez 2025}
+      \resumeItemListStart
+        \resumeItem{Selecionado por \textbf{desempenho acadêmico} em processo seletivo com banca avaliadora.}
+        \resumeItem{\textbf{Suporte e correção de códigos} dos alunos, apoio e participação em \textbf{maratonas de programação}.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Marketing e Vendas | Central Festas}{Fev 2020 - Jul 2025}
+      \resumeItemListStart
+        \resumeItem{\textbf{Marketing digital} com gestão de tráfego pago e orgânico de um espaço de eventos.}
+        \resumeItem{\textbf{Liderança na organização} de eventos e \textbf{controle operacional}, garantindo a eficiência dos processos do negócio.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Empreendedorismo e Gestão Digital | Xand.apparel e Xan.imports}{Jan 2018 - Junho 2024}
+      \resumeItemListStart
+        \resumeItem{\textbf{Criação e gestão completa de operações de e-commerce} com alcance nacional.}
+        \resumeItem{Responsável pela gestão de marketing, logística e \textbf{análise de dados das vendas}, com foco em \textbf{autonomia e eficiência}.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{PROJETOS}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/xandaodev/gerenciamento_investimentos_cripto}{Sistema de Gestão de Investimentos em Criptoativos}} $|$ Java}{}
+          \resumeItemListStart
+            \resumeItem{Desenvolvimento de uma aplicação para gerenciamento e monitoramento de investimentos em criptomoedas.}
+            \resumeItem{Implementação de lógica para cálculo de preço médio, rentabilidade, lucros, simulações, relatórios.}
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/Jvfmjamba/sistema-reserva-salas}{Sistema de Reserva de Salas (Projeto Acadêmico)}} $|$ Java}{}
+          \resumeItemListStart
+            \resumeItem{Desenvolvimento de um software voltado para a organização e agendamento de espaços físicos da universidade.}
+            \resumeItem{Aplicação de Estruturas de Dados para otimização de buscas e garantia de integridade nos horários agendados.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+%-----------SKILLS-----------
+\section{HABILIDADES TÉCNICAS / TECNOLOGIAS}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{JAVA | C | SQL | MySQL | GIT/GITHUB | VS Code/IntelliJ | ORIENTAÇÃO A OBJETOS  ESTRUTURA DE DADOS | PACOTE OFFICE | MARKETING | VENDAS} \\
+     
+    }}
+ \end{itemize}
+
+%-----------CERTIFICATIONS-----------
+\section{CURSOS E CERTIFICAÇÕES \hfill \small \href{https://www.linkedin.com/in/alexandrevital/details/certifications/}{\faLinkedin \hspace{1pt} Ver Certificados}}
+ \resumeItemListStart
+    \resumeItem{Java Básico - \textit{Curso em vídeo}; HTML5 - \textit{Curso em vídeo}; Java COMPLETO - POO - \textit{Nelio Alves}; O curso completo de Banco de Dados e SQL - \textit{Felipe Mafra}; Spring Boot Expert: JPA, REST, JWT, OAuth2 com Docker e AWS - \textit{Udemy}; Ecossistema de Fintechs e pagamentos digitais - \textit{FGV online}; Administrador de Banco de Dados - \textit{IFRS}.}
+ \resumeItemListEnd
+%-------------------------------------------
+\end{document}
